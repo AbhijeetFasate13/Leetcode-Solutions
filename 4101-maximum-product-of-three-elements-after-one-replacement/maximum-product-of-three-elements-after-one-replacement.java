@@ -14,6 +14,8 @@ class Solution {
                         b = nums[j];
                     }
                 }
+            else
+                i = n - 3;
         }
         return a * b < 0 ? a * b * (-100000) : a * b * 100000;
     }
