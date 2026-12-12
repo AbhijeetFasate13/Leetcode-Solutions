@@ -4,11 +4,11 @@ class Solution {
         Arrays.sort(nums);
         long a = 0, b = 0, prod = 0;
         for (int i = 0; i < n; i++) {
-            if (i < 3 || i >= n - 3)
+            if (i < 2 || i >= n - 2)
                 for (int j = 0; j < n; j++) {
                     if (i == j)
                         continue;
-                    if ((j < 3 || j >= n - 3) && Math.abs(nums[i] * nums[j]) > prod) {
+                    if ((j < 2 || j >= n - 2) && Math.abs(nums[i] * nums[j]) > prod) {
                         prod = Math.abs(nums[i] * nums[j]);
                         a = nums[i];
                         b = nums[j];
